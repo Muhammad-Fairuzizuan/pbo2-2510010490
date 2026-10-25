@@ -97,13 +97,15 @@ Metode `tampilkanRingkasan()` dan `updateDigitLabel()` juga terlihat pada Naviga
 
 Screenshot berikut memperlihatkan bahwa event `actionPerformed` pada `daftarButton` terhubung dengan `daftarButtonActionPerformed`.
 
-![Properties bagian Events pada tombol Daftar](images/events-daftar.png)
+<img width="1920" height="1020" alt="Screenshot 2026-10-25 193612" src="https://github.com/user-attachments/assets/3342aecf-5bd1-4632-807d-50fb84e76cdb" />
+
 
 ### 5.2 Dialog ringkasan pendaftaran
 
 Dialog berikut menampilkan data yang telah diisikan pada form anggota perpustakaan.
 
-![Dialog ringkasan data anggota perpustakaan](images/dialog-ringkasan.png)
+<img width="1920" height="1020" alt="Screenshot 2026-10-25 193946" src="https://github.com/user-attachments/assets/df5d6093-9844-46ef-bc3f-aaf3be835ae3" />
+
 
 **Catatan evaluasi:** Pada screenshot, label **Jenis Kelamin** menampilkan nilai **Mahasiswa**. Label tersebut seharusnya **Jenis Anggota** agar sesuai dengan data form. Jendela Output di belakang dialog juga menunjukkan error bahwa `digitLabel` bernilai `null`; inisialisasi atau referensi komponen tersebut masih perlu diperiksa. Munculnya dialog belum membuktikan seluruh fungsi aplikasi bebas error.
 
@@ -111,20 +113,8 @@ Dialog berikut menampilkan data yang telah diisikan pada form anggota perpustaka
 
 Screenshot berikut memperlihatkan dialog **Keluar dari aplikasi?** dengan pilihan **Yes** dan **No** saat pengguna hendak menutup jendela.
 
-![Dialog konfirmasi keluar dari aplikasi](images/dialog-konfirmasi-keluar.png)
+<img width="1920" height="1020" alt="Screenshot 2026-10-25 194111" src="https://github.com/user-attachments/assets/afaf4d2e-28a1-4502-813a-4719cc43baac" />
 
 ## 6. Deklarasi Penggunaan AI
 
-Saya menggunakan **ChatGPT dari OpenAI** untuk membantu menyusun struktur README, memparafrasekan referensi jawaban yang diberikan, memperbaiki penjelasan teknis tentang event Java Swing, serta menyusun peta event berdasarkan screenshot.
-
-Tangkapan layar berasal dari proyek yang saya lampirkan, bukan gambar buatan AI. Penyusunan laporan ini tidak mencakup pengujian ulang aplikasi atau pemeriksaan kode sumber secara lengkap. Bagian peta event yang belum terverifikasi telah diberi keterangan agar dapat saya cocokkan kembali dengan implementasi proyek.
-
-## 7. Penempatan Berkas
-
-Simpan `README.md` pada folder proyek bersama folder `images` yang berisi:
-
-- `images/events-daftar.png`
-- `images/dialog-ringkasan.png`
-- `images/dialog-konfirmasi-keluar.png`
-
-Unggah README dan folder gambar tersebut ke repositori dengan struktur yang sama agar screenshot tampil pada halaman GitHub.
+Saya menggunakan **ChatGPT dari OpenAI** untuk membantu menyusun struktur README, memperbaiki penjelasan teknis tentang event Java Swing, serta menyusun peta event berdasarkan screenshot.
