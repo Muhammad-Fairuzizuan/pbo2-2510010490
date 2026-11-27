@@ -49,5 +49,8 @@ FormPendaftaran P03 dijalankan kembali dan ukuran jendelanya diubah. Kode hasil 
 
 ## Penilaian teman dan kelengkapan pengumpulan
 
-- Saran dari teman: isi setelah teman mencoba form, termasuk memilih jenis anggota dan mengubah ukuran jendela.
+- Saran dari teman: tambahkan ringkasan tata tertib yang bisa dibuka dari tulisan “Setuju dengan tata tertib perpustakaan”.
 - [Tangkapan layar tab Design dan Navigator](bukti/anggota-design.png)
+
+## Deklarasi AI
+Saya menggunakan ChatGPT untuk membantu saya menyusun README.md dan meminta saran mengenai penilaian terhadap project ini.
