@@ -37,6 +37,11 @@ Pada percobaan ini NPM diisi 12345, nama Al, email siti@, dan nomor HP 0812. Pro
 | 9 | Membantu pengguna memperbaiki kesalahan | Pesan email memberi contoh yang bisa ditiru. Pesan nama `Nama Tidak boleh angka` kurang jelas untuk kasus seperti `Budi2`. | 1 | Gunakan **“Nama tidak boleh mengandung angka.”** |
 | 10 | Bantuan dan dokumentasi | Tooltip NPM berbunyi `Isi NPM anda disini`. Pengguna yang belum tahu format NPM masih harus menebak syaratnya. | 1 | Ganti menjadi **“Masukkan 10 digit NPM tanpa spasi, contoh 2410010123.”** |
 
+##Tabel singkat  berisi temuan, perbaikan dan commit perbaikan
+| Temuan peninjau | Perbaikan yang saya lakukan | Commit perbaikan |
+|---|---|---|
+| Saat hanya program studi yang diubah, menekan **Batal** langsung menghapus pilihan tanpa meminta konfirmasi. | Saya memperbarui `adaIsian()` agar mendeteksi perubahan program studi, jenis anggota, dan persetujuan. Tombol **Batal** kini menampilkan dialog konfirmasi. Memilih **No** mempertahankan pilihan, sedangkan **Yes** mengembalikan form ke kondisi awal. | [19afb4f](https://github.com/Muhammad-Fairuzizuan/pbo2-2510010490/commit/19afb4f4ddf69d56c828f4d5743634b2fe0726a0) |
+
 ## Deklarasi penggunaan AI
 
 ChatGPT model GPT-6.2 Astra digunakan untuk membantu menyusun README.md dan memberikan penilaian terhadap sistem saya berupa lembar *peer review*.
