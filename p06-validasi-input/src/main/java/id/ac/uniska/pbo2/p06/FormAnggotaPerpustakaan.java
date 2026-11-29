@@ -606,7 +606,10 @@ public class FormAnggotaPerpustakaan extends javax.swing.JFrame {
     private boolean adaIsian() {
         return !npmField.getText().isBlank() || !namaField.getText().isBlank()
                 || !emailField.getText().isBlank() || !hpField.getText().isBlank()
-                || !alamatArea.getText().isBlank();
+                || !alamatArea.getText().isBlank()
+                || programCombo.getSelectedIndex() > 0
+                || dosenRadio.isSelected() || umumRadio.isSelected()
+                || tataTertibCheck.isSelected();
     }
 
     private void kosongkan() {
