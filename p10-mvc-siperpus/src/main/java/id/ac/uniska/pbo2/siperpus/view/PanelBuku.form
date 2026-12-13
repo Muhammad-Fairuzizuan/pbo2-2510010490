@@ -50,7 +50,7 @@
 </Container>
 <Container class="javax.swing.JScrollPane" name="tabelScroll">
 <Constraints><Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout" value="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout$BorderConstraintsDescription"><BorderConstraints direction="Center"/></Constraint></Constraints>
-<Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupport"></Layout>
+<Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
 <SubComponents>
 <Component class="javax.swing.JTable" name="bukuTable">
 <Properties>
